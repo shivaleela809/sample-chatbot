@@ -1,0 +1,30 @@
+# groq==0.9.0
+# python-dotenv==1.0.0
+# flask==3.0.0
+# flask-cors==4.0.0
+
+
+# LLM and API
+groq==0.9.0
+openai==1.12.0
+
+# Web Framework
+flask==3.0.0
+flask-cors==4.0.0
+
+# Data Analysis and Visualization
+matplotlib==3.8.2
+pandas==2.1.4
+numpy==1.26.3
+seaborn==0.13.0
+
+# NLP and Sentiment Analysis
+textblob==0.17.1
+nltk==3.8.1
+
+# Utilities
+python-dotenv==1.0.0
+requests==2.31.0
+
+# Database (optional)
+sqlalchemy==2.0.25
